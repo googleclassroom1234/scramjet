@@ -30,10 +30,7 @@
       "default": "./lib/index.cjs"
     }
   },
-  "files": [
-    "dist",
-    "lib"
-  ],
+  "files": ["dist", "lib"],
   "keywords": [],
   "author": "",
   "devDependencies": {
