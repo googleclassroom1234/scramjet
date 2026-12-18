@@ -7,8 +7,7 @@
 	"main": "./dist/scramjet-external.mjs",
 	"module": "./dist/scramjet-external.mjs",
 	"types": "./dist/types/typesEntry.d.ts",
-	"scripts": {
-		"prepare": "npm run build"
+	"scripts": {}
 	},
 	"repository": {
 		"type": "git",
